@@ -1,0 +1,127 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #f4f8fb;
+    color: #333;
+}
+
+header {
+    background: #0a7cff;
+    color: white;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    font-size: 24px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+.hero {
+    background: linear-gradient(rgba(10, 124, 255, 0.9), rgba(10, 124, 255, 0.9)), url('https://images.unsplash.com/photo-1580281657527-47f249e8f82b');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 80px 40px;
+    text-align: center;
+}
+
+.hero h2 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.hero button {
+    background: #ffffff;
+    color: #0a7cff;
+    border: none;
+    padding: 12px 25px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.section {
+    padding: 60px 40px;
+}
+
+.section h3 {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 40px;
+    color: #0a7cff;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.product {
+    background: white;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.product img {
+    width: 100px;
+    margin-bottom: 15px;
+}
+
+.product h4 {
+    margin-bottom: 8px;
+}
+
+.product p {
+    font-size: 14px;
+    margin-bottom: 10px;
+    color: #666;
+}
+
+.price {
+    font-weight: bold;
+    color: #0a7cff;
+    margin-bottom: 10px;
+}
+
+.product button {
+    background: #0a7cff;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+footer {
+    background: #0a7cff;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+footer p {
+    font-size: 14px;
+}
