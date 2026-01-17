@@ -23,11 +23,33 @@ header h1 {
     font-size: 24px;
 }
 
+@media (min-width: 350px) and (max-width: 400px) {
+    header{
+        position: relative;
+        padding-left: 10px;
+        padding-right: 11.9px;
+    }
+    header h1 {
+        font-size: 15.7px;
+    }
+    nav{
+        display: flex;
+        justify-content: space-evenly;
+    }
+
+    nav a {
+        /* your styles here */
+        font-size: 11px;
+        
+    }
+}
+
 nav a {
     color: white;
     text-decoration: none;
     margin-left: 20px;
     font-weight: bold;
+    justify-content: space-evenly;
 }
 
 .hero {
@@ -72,7 +94,7 @@ nav a {
 
 .products {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr ));
     gap: 25px;
 }
 
